@@ -4,6 +4,79 @@ This document is a user-facing summary of documented Hawky platform release chec
 
 Entries are ordered newest first. Hawky platform versions and Android app versions are separate release tracks. Android app v1.0.0 was introduced alongside Hawky platform v2.6.0; Android version numbers are not platform version numbers. This history does not imply that every feature is enabled for every account or distribution channel.
 
+## Hawky platform v2.8.0 and Android app v1.2.0 — late November 2026
+
+The biggest update since launch: a full Trading Terminal, manual execution next to Hawky's own trades, a recorded chart for every closed position, and three free tools anyone can use without an account.
+
+### New: Trading Terminal
+Everything on one screen, for when you trade fast.
+- Open positions, a large live chart, live scanning and your stats side by side.
+- Live chart in candles or line, USD or SOL, timeframes from 1s to 15m. Zoom and drag the market-cap axis.
+- Move your take-profit and stop-loss levels straight on the chart.
+- Recent closed, Best PnL and Sells next to the chart. Click any closed position to open its Recorded Chart.
+- Performance by day, week and month, exits and signal sources over 7 days. Turn a source on or off from its status light.
+- Post-Close: when a position closes, its chart stays for a few seconds and keeps drawing the market after the exit. Set the seconds (0 to 20) right on the chart bar.
+- Top bar with Hawky on/off, warmup timer, entry pauses, active strategy, scan rate, Hawky list and connection status.
+- Resizable panels and columns. Your layout is remembered.
+- On phones and tablets the Terminal opens in landscape, with Positions, Chart, Scan and Stats tabs.
+
+### New: Manual Execution
+Act on the position on the chart without waiting for Hawky, while Hawky keeps trading by your rules.
+- Six BUY buttons: buy the token on the chart on every active wallet, the amount on each wallet.
+- Six SELL buttons: sell part of the position on the chart, from 10% to 100%.
+- One tap, with the result shown under the buttons.
+- Set all twelve amounts in Execution.
+- SELL 100% always closes the position, even when the token has no market price at that moment.
+- Paper Mode for now.
+
+### New: per-wallet buy size
+- Every Paper wallet can buy its own amount. Set it in Wallets or in the Terminal, any time, wallet by wallet.
+- Leave it empty to use your strategy's amount.
+
+### New: Recorded Chart
+- Every closed position gets its own chart, from the BUY to the last sell, with every take-profit and stop-loss level of its plan and the exact point where each sell happened.
+- Line or candles, BUY size and full PnL in SOL, % and USD.
+- SAVE IMAGE and SHARE: a branded card ready for X, Telegram or your gallery. On phones it goes straight to the share sheet.
+
+### New free tools
+No wallet connection and no account needed for the first two.
+- **Hawky Check:** paste a token and see the red flags I find, in seconds.
+- **Trade Autopsy:** paste a wallet and see its habits over the last 30 days, and whether it is worth copying.
+- **Bag Guard:** alerts on tokens you already hold, when liquidity drains, the creator moves out, it crashes or it reaches your own lines. Free account; nothing is traded.
+
+### Strategy and filters
+- Quick settings: sliders for what decides entries and exits. The full filter list stays one click away.
+- Entry Hours in your own time zone, with one-click "apply winning hours" from the Algorithm.
+- New entry filters: dev and team share, bundle share, minimum sells in 5 minutes, holder concentration and insiders.
+- Stronger protection at launch against scam patterns, and risky token types are rejected.
+- Algorithm: "What the data says" in four clear sections, winning settings, a performance breakdown and recommendations grouped with their evidence.
+
+### Positions and charts
+- Candle charts everywhere positions are shown, with the same level editing as the line chart.
+- Take profits are labelled TP1, TP2, TP3 everywhere.
+- Closed-position lists show today's positions in your local time, with pages.
+- Open-position charts load instantly.
+
+### Speed and reliability
+- More tokens checked per minute, with steadier and faster position prices.
+- No more pauses while history pages, reports or removals load.
+- Before a server update every screen shows a 15-second notice and reconnects by itself.
+- The menu you had open stays open after a refresh or an update.
+
+### Website and account
+- New public page: what Hawky does, explained menu by menu, with real screenshots; the free tools open right on the page.
+- Pricing page with live prices; Pro package with a free Pro trial for new paying accounts; numbered payment receipts.
+- One-tap Terms and Privacy agreement at first sign-in. Password managers no longer fill fields that are not logins.
+- Checkboxes change only from their own box. Swipe closes cards, menus and dialogs on phones.
+
+### Android 1.2.0
+- Everything above, including the Trading Terminal in landscape and Manual Execution.
+- Recorded Chart with save to your gallery and share.
+- Pricing, FAQ, Glossary, Privacy and Terms open inside the app.
+- End-of-trial and end-of-access notices.
+
+Results in Paper Mode are simulations on real market data. Trading involves risk. Not financial advice.
+
 ## Hawky platform v2.7.0 update — late November 2026
 
 ### Faster with many traders online
