@@ -4,6 +4,29 @@ This document is a user-facing summary of documented Hawky platform release chec
 
 Entries are ordered newest first. Hawky platform versions and Android app versions are separate release tracks. Android app v1.0.0 was introduced alongside Hawky platform v2.6.0; Android version numbers are not platform version numbers. This history does not imply that every feature is enabled for every account or distribution channel.
 
+## Hawky platform v2.8.1 and Android app v1.2.3 — late November 2026
+
+Autonomous adaptation arrives across Local, Website, and Android, alongside a major mobile polish pass and Android 15/16 status-bar fixes.
+
+### New: Hawky Adaptive Engine
+Let Hawky continuously calibrate your Entry Filters and Execution protection to live market conditions, while keeping your capital limits and security rules strictly under your control.
+- Independent **Hawky** switches for Entry Filters and Execution & Protection in Quick Settings, plus an explicit **CUSTOM** mode when you want full manual control.
+- Automatic market-posture detection (**Defensive**, **Balanced**, **Momentum**, **Calibrating**) with Automatic Break-Even protection, dynamic trailing adjustments, and automatic take-profit consolidation.
+- **Hawky Decisions Journal:** every automatic adjustment and safety rollback is logged with exact before → after values and a one-tap **Undo** button.
+- **Hawky Pulse** on the public site: a live, anonymized feed showing recent autonomous posture shifts.
+
+### Charts, Projections, and Plans
+- **Post-Close window extended up to 30 seconds** so you can watch how a token behaves right after exit.
+- Improved Watchlist price-projection corridor with fresher market-context updates and smoother multi-minute calibration.
+- Updated **Free**, **Pro**, and **Pro + Hawky** plans (plus standalone **Hawky Engine**), with color-coded account plan and Free Trial badges in the top bar across Local and Terminal.
+
+### Mobile, iOS PWA, and Android 1.2.3
+- Fixed Android 15 & 16 and iOS PWA top-bar safe-area spacing so the header never sits under system status icons.
+- Added floating quick-action buttons while scrolling on phones, instant tap-outside dismissal on every menu and dialog, and a cleaner landscape Trading Terminal layout.
+- Fixed Hawky Decisions unread counters resetting cleanly on Website and mobile when closing the journal, and simplified Website system alerts to keep them clear and account-focused.
+
+Results in Paper Mode are simulations on real market data. Trading involves risk. Not financial advice.
+
 ## Hawky platform v2.8.0 and Android app v1.2.0 — late November 2026
 
 The biggest update since launch: a full Trading Terminal, manual execution next to Hawky's own trades, a recorded chart for every closed position, and three free tools anyone can use without an account.
