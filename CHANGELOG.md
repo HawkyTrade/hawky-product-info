@@ -4,6 +4,54 @@ This document is a user-facing summary of documented Hawky platform release chec
 
 Entries are ordered newest first. Hawky platform versions and Android app versions are separate release tracks. Android app v1.0.0 was introduced alongside Hawky platform v2.6.0; Android version numbers are not platform version numbers. This history does not imply that every feature is enabled for every account or distribution channel.
 
+## Hawky platform v2.9.0 — early December 2026
+
+Set everything from the Terminal, save your best setups, and see every armed exit right on the chart. Plus new safety filters, a sharper Hawky Check, and Recent Wins on the public site.
+
+### New: Trading Setup in the Terminal
+- A **Trading Setup** button in the Live Scanning header (**Setup** on phones) opens your full setup in one large panel: Entry Filters, Execution and Protection.
+- Change anything while you watch the market. The Trading Setup card in Local and the Terminal panel update each other instantly.
+- Full screen width on desktop. On phones: Close at the top and at the end, or swipe it away.
+- The same plan rules as before: you get exactly the settings your plan includes, wherever you open them.
+
+### New: Saved Strategies
+- **Save** up to 5 named setups for Entry Filters and Execution, and **Restore** any of them in one tap.
+- Available on Pro plans.
+
+### Exits you can see
+- Every armed exit is drawn on your position charts: take-profit levels, stop loss, floor and break-even.
+- Drag **Floor** and **Break-even** straight on the chart, lot by lot.
+- When an exit fires, it gets a colored **HIT** dot on the live chart and in the Recorded Chart.
+
+### Safety filters
+- **Transfer tax:** tokens that charge more than 3% on every transfer are skipped, and hidden transfer traps are checked before every buy.
+- **Dev wallet** and **Largest holder** share of supply are checked for every account.
+- New **Snipers** slider in your setup.
+- **Top 10 holders** always stays yours: Hawky never changes it, even when it runs your Entry Filters.
+- **Same-CA cooldown** slider: how long Hawky waits before buying the same token again.
+
+### Hawky Adaptive
+- A change is kept only when your own trades prove it works; otherwise Hawky rolls it back.
+- Hawky also watches the tokens it turned down, so it does not loosen a filter that would have let losers in.
+- You get a notification when a change is kept.
+
+### Hawky Check
+- Shows the full net result in SOL, not only the percent.
+- Names the best entry on the token, and when it happened.
+- Tells Hawky's view at the time of your check.
+
+### Charts and Live Scanning
+- Smoother candles with no gaps, on live charts and in the Recorded Chart.
+- Take-profit zones filled in color; **Volatility 5m** shown in the Recorded Chart.
+- Quick **VIEW** link next to tokens in Recent closed, Best PnL and Sells; choose which site VIEW opens.
+- Live Scanning shows tokens stopped before analysis, with the reason.
+- Turn the projection **Cone** on or off.
+
+### Public site
+- **Recent Wins:** open it from the Hawky Pulse header to see recent closed wins with their charts, red below the entry price and green above.
+
+Results in Paper Mode are simulations on real market data. Trading involves risk. Not financial advice.
+
 ## Hawky platform v2.8.1 and Android app v1.2.3 — late November 2026
 
 Autonomous adaptation arrives across Local, Website, and Android, alongside a major mobile polish pass and Android 15/16 status-bar fixes.
