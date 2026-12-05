@@ -18,6 +18,11 @@ Set everything from the Terminal, save your best setups, and see every armed exi
 - **Save** up to 5 named setups for Entry Filters and Execution, and **Restore** any of them in one tap.
 - Available on Pro plans.
 
+### New: Weak start exit
+- Cuts a trade that starts badly: if a position is still at −5% or lower after the seconds you set, and TP1 has not been hit yet, Hawky sells it in full.
+- On by default at 30 seconds for every account. Change it, or set 0 to turn it off, in Trading Setup → Stop Loss.
+- Presets and Hawky Adaptive never change it; it stays your setting.
+
 ### Exits you can see
 - Every armed exit is drawn on your position charts: take-profit levels, stop loss, floor and break-even.
 - Drag **Floor** and **Break-even** straight on the chart, lot by lot.
